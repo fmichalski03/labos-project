@@ -15,7 +15,7 @@
   - [x] Wybór sprzętu
   - [x] Host z zależnościami
 - [ ] S2
-  - [ ] Pobrany Image Builder dla wybranego targetu
+  - [x] Pobrany Image Builder dla wybranego targetu
   - [ ] Widoczny profil, `files/etc/config/*`
 - [ ] S3
   - [ ] build-image.sh działa
